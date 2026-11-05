@@ -1,0 +1,7 @@
+.logopen /t T26-radial-native.txt
+bu OLMRadialBlur+0x88b6 ".echo T26 context A8 before getter; r rdi; dq @rdi+0xa8 L1; gc"
+bu OLMRadialBlur+0xd9f4 ".echo T26 getter destination; r r9; !address @r9; gc"
+bu OLMRadialBlur+0x19f24 ".echo T26 first descriptor store; r rcx rdx; !address @rdx; gc"
+sxe av
+// On exception: .exr -1; .ecxr; r; kv; lmvm OLMRadialBlur
+// No pointer changes, forced returns or memory patches.
