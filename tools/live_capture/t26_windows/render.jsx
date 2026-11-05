@@ -8,7 +8,7 @@
  if(p.renderQueue.numItems)throw Error('Empty render queue required');
  if(!read('evidence/reopen_'+d+'.json').exact)throw Error('Missing successful reopen');
  p.gpuAccelType=GpuAccelType.SOFTWARE;app.setMultiFrameRenderingConfig(false,100);
- if(p.workingSpace!==''||p.linearBlending||p.linearizeWorkingSpace)throw Error('Color settings differ');
+ if((p.workingSpace!==''&&p.workingSpace!=='None')||p.linearBlending||p.linearizeWorkingSpace)throw Error('Color settings differ');
  for(var i=0;i<m.renders.length;i++){var s=m.renders[i];if(s.depth!==d)continue;
  var record='evidence/'+s.id+'.json';if(new File(root.fsName+'/'+record).exists)throw Error('Refuse overwrite '+record);
  var c=null;for(var j=1;j<=p.numItems;j++)if(p.item(j).name===s.comp)c=p.item(j);if(!c)throw Error('Missing comp');
