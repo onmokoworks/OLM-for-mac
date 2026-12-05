@@ -38,10 +38,15 @@ def default_worker():
     configured = os.environ.get('OLM_AEX_WORKER')
     if configured:
         return Path(configured)
-    # F46: F45 plus imported UCRT double pow in default FMA mode.
-    # F45 and older workers remain selectable with --worker / OLM_AEX_WORKER.
-    retained = Path.home()/'.cache/olm-emu/worker-F46-pow/aex-guest-worker'
-    return retained if retained.is_file() else None
+    # F55: F54c plus AEXCOMPAT_TIMEOUT_MICROSECONDS, so the per-call wall clock
+    # follows --case-timeout instead of a fixed 20 s. F46 (imported UCRT double
+    # pow in default FMA mode) and older workers remain selectable with
+    # --worker / OLM_AEX_WORKER, and are the fallback when F55 is not built.
+    for name in ('worker-F55-timeout', 'worker-F46-pow'):
+        retained = Path.home()/'.cache/olm-emu'/name/'aex-guest-worker'
+        if retained.is_file():
+            return retained
+    return None
 
 
 

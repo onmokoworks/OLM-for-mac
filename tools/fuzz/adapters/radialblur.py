@@ -13,7 +13,7 @@ import tempfile
 import time
 
 from core import case_seed, command, sha
-from .public import geometry_arguments, geometry_environment, ROOT as FUZZ_ROOT
+from .public import geometry_arguments, geometry_environment, worker_timeout_environment, ROOT as FUZZ_ROOT
 
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT/'tools/emulation'))
@@ -50,6 +50,7 @@ class Adapter:
             if (key.startswith(('OLMRADIALBLUR_', 'OLM_RADIALBLUR_', 'OLM_F52_'))
                     or key.endswith(('_PROBE_DIRECTORY', '_PLANES_DIRECTORY'))):
                 del self.env[key]
+        self.env.update(worker_timeout_environment(self.timeout))
 
     def defaults(self, w, h):
         params = []
