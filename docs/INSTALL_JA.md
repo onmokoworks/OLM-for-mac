@@ -12,7 +12,7 @@
 
 1. After Effectsを終了します。
 2. 配布ZIPを展開します。
-3. 中の10個の `.plugin` を、次のフォルダーにコピーします。
+3. 中の12個の `.plugin` を、次のフォルダーにコピーします。
 
    ```text
    ~/Library/Application Support/Adobe/Common/Plug-ins/7.0/MediaCore/
@@ -50,7 +50,7 @@ scripts/install_mac_plugins_to_mediacore.sh --audit-only
 
 3. After Effectsを起動し直します。
 
-解除するのは、この10個のプラグインだけにしてください。それでも読み込まれないときは、表示された文言とmacOSのバージョンを添えて報告してください。
+解除するのは、この12個のプラグインだけにしてください。それでも読み込まれないときは、表示された文言とmacOSのバージョンを添えて報告してください。
 
 ## 最初に確かめること
 
@@ -64,7 +64,7 @@ scripts/install_mac_plugins_to_mediacore.sh --audit-only
 
 ## アンインストール
 
-After Effectsを終了して、`MediaCore` から10個のOLMプラグインを別の場所に移します。
+After Effectsを終了して、`MediaCore` から12個のOLMプラグインを別の場所に移します。
 
 ## 不具合の報告
 

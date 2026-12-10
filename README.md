@@ -21,6 +21,8 @@ Windows版After Effectsプラグイン「OLM Tools」をMacで利用できるよ
 | OLMSmoother | 8／16 bpc | 32 bpcには非対応です（Windows版も同様です）。32 bpcのコンポジションでは、After Effectsが色深度を変換して渡します |
 | OLMSmoother2 | 8／16／32 bpc | |
 | OLMToonDilate | 8／16／32 bpc | |
+| OLM Anti Anti Alias | 8／16／32 bpc | v1.1.0で追加しました。パレットを操作する3つのボタンは、After Effects上での動作をまだ確認していません |
+| OLM UV Map | 8／16／32 bpc | v1.1.0で追加しました |
 
 ## Windows版との互換性
 
@@ -30,11 +32,13 @@ Windows版After Effectsプラグイン「OLM Tools」をMacで利用できるよ
 
 ## Rust版（開発中）
 
-現在配布しているv1.0.0は、2026年11月12日のOLM Toolsの更新より前の版をもとにしています。この更新（新規のOLM UV MapとOLM Anti Anti Alias、ColorKeep、OLMColorKey、OLMDistanceGradation、OLMSmoother2の更新）には、[`rust/`](rust/README.md) 以下で開発中のRust版が対応しています。
+2026年11月12日のOLM Toolsの更新（新規のOLM UV MapとOLM Anti Anti Alias、ColorKeep、OLMColorKey、OLMDistanceGradation、OLMSmoother2の更新）には、[`rust/`](rust/README.md) 以下で開発中のRust版が対応しています。
+
+v1.1.0では、新規の2本（OLM Anti Anti AliasとOLM UV Map）だけをRust版から先に配布しています。ほかの10本はv1.0.0と同じもので、この更新より前の版をもとにしています。
 
 - 12個のプラグインすべてについて、エミュレーター上で動作させた最新の元のプラグインと出力を比較し、各プラグインが対応する色深度のうち元のプラグインが描画できる条件では、1ビットの差異もないことを確認しています。
 - Windows（x64）とMac（Apple Silicon／Intel）向けにビルドでき、自動テストで同じ結果になることを確認しています。
-- After Effects上での動作確認はまだ行っていないため、配布はしていません。次の条件をすべて満たした時点で、v1.0.0に代わる版としてリリースします。
+- 新規の2本は、MacのAfter Effects 2026（Apple Silicon）で、8／16／32 bpcの書き出し結果が元のプラグインと一致することを確認しました。既存の10本のRust版は、次の条件をすべて満たした時点で、v1.0.0の10本に代わる版としてリリースします。
   - WindowsとMac（Apple Silicon／Intel）のAfter Effectsで12個すべてが動作し、元のプラグインと書き出し結果が一致すること
   - 元のプラグインやv1.0.0で保存したプロジェクトを開いたとき、設定値がそのまま引き継がれること
   - ドラフト画質でも元のプラグインと一致すること
@@ -50,7 +54,7 @@ Windows版After Effectsプラグイン「OLM Tools」をMacで利用できるよ
 
 ## インストール
 
-After Effectsを終了してから、配布ZIPファイル内の10個の `.plugin` を次のフォルダーにコピーしてください。
+After Effectsを終了してから、配布ZIPファイル内の12個の `.plugin` を次のフォルダーにコピーしてください。
 
 ```text
 ~/Library/Application Support/Adobe/Common/Plug-ins/7.0/MediaCore/

@@ -21,6 +21,8 @@ This is an unofficial port that allows the "OLM Tools" After Effects plugins, or
 | OLMSmoother | 8 / 16 bpc | No 32 bpc support (same as the Windows version). In a 32 bpc comp, AE converts the bit depth for it |
 | OLMSmoother2 | 8 / 16 / 32 bpc | |
 | OLMToonDilate | 8 / 16 / 32 bpc | |
+| OLM Anti Anti Alias | 8 / 16 / 32 bpc | New in v1.1.0. The three palette buttons have not yet been tested inside After Effects |
+| OLM UV Map | 8 / 16 / 32 bpc | New in v1.1.0 |
 
 ## Compatibility with the Windows version
 
@@ -30,11 +32,13 @@ We compare the results of the original plugin running in an emulator with those 
 
 ## Rust version (in development)
 
-The current release, v1.0.0, is based on OLM Tools as they were before the 2026-11-12 update. That update added OLM UV Map and OLM Anti Anti Alias and updated ColorKeep, OLMColorKey, OLMDistanceGradation and OLMSmoother2. The Rust version under [`rust/`](rust/README.md) supports it.
+The Rust version under [`rust/`](rust/README.md) supports the 2026-11-12 update of OLM Tools. That update added OLM UV Map and OLM Anti Anti Alias and updated ColorKeep, OLMColorKey, OLMDistanceGradation and OLMSmoother2.
+
+v1.1.0 ships only the two new plugins (OLM Anti Anti Alias and OLM UV Map) from the Rust version. The other ten are the same as in v1.0.0 and are based on OLM Tools as they were before the update.
 
 - For all 12 plugins, we compared the output with the latest original plugins running in an emulator. At every bit depth each plugin supports, the output is bit-for-bit identical wherever the original can render.
 - It builds for Windows (x64) and Mac (Apple Silicon and Intel), and automated tests confirm the same results on each.
-- It has not yet been tested inside After Effects, so it is not distributed yet. It will be released, replacing v1.0.0, when all of the following are met:
+- For the two new plugins, we confirmed in After Effects 2026 on Mac (Apple Silicon) that exported frames at 8, 16 and 32 bpc match the original plugins. The Rust versions of the other ten will replace the v1.0.0 plugins when all of the following are met:
   - All 12 plugins work in After Effects on Windows and on Mac (Apple Silicon and Intel), and their exported frames match the original plugins.
   - Projects saved with the original plugins or with v1.0.0 open with their settings intact.
   - The output also matches the originals at Draft render quality.
@@ -50,7 +54,7 @@ For validation details and build instructions, see the [Rust README](rust/README
 
 ## Installation
 
-Please quit After Effects, then copy the 10 `.plugin` files from the release ZIP into the following folder:
+Please quit After Effects, then copy the 12 `.plugin` files from the release ZIP into the following folder:
 
 ```text
 ~/Library/Application Support/Adobe/Common/Plug-ins/7.0/MediaCore/

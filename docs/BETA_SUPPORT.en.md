@@ -33,8 +33,17 @@ We compare on the render path AE normally uses (Smart Render). OLMSmoother is co
 
 ## Checks in the real After Effects
 
-- In After Effects 2026 for macOS, all 10 plugins load, apply and render.
+- In After Effects 2026 for macOS, the 10 plugins from v1.0.0 load, apply and render.
 - We also ran the actual plugins at real sizes (1920×1080 and 3840×2160), looked for cases that failed to render and measured render times, and fixed the problems we found.
+
+## The two plugins added in v1.1.0
+
+OLM Anti Anti Alias and OLM UV Map are compared with the original plugins as updated on 2026-11-12.
+
+- Built for Windows and compared against the originals running in the emulator, 206 cases at each of 8, 16 and 32 bpc (including preview resolutions 1, 1/2 and 1/4) all matched.
+- The plugins built for Mac also match the originals on all 54 stored cases (18 per bit depth).
+- In After Effects 2026 on Mac (Apple Silicon), we exported the same 54 cases. AE converts alpha before and after an effect, so we compared against values that include that conversion; all matched. Reopening the saved projects kept every setting.
+- Not yet checked: the three palette buttons of Anti Anti Alias, Intel Macs, Draft quality, and exports from After Effects on Windows.
 
 ## What we do not compare
 

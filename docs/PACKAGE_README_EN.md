@@ -7,7 +7,7 @@ An unofficial Mac port of the Windows After Effects plugins "OLM Tools". Back up
 ## Install
 
 1. Quit After Effects.
-2. Copy the 10 `.plugin` bundles in this folder to:
+2. Copy the 12 `.plugin` bundles in this folder to:
 
    ```text
    ~/Library/Application Support/Adobe/Common/Plug-ins/7.0/MediaCore/
@@ -28,15 +28,16 @@ xattr -dr com.apple.quarantine ~/Library/Application\ Support/Adobe/Common/Plug-
 - macOS 11 or later (Apple Silicon / Intel)
 - Tested with After Effects 2026 (26.3)
 - CPU rendering only (GPU rendering is not supported)
-- OLMSmoother supports 8/16 bpc; the other nine support 8/16/32 bpc
+- OLMSmoother supports 8/16 bpc; the other eleven support 8/16/32 bpc
+- OLM Anti Anti Alias and OLM UV Map, added in v1.1.0, have been tested on Apple Silicon Macs
 
 ## More information
 
-- Installation guide: https://github.com/onmokoworks/OLM-for-mac/blob/v1.0.0/docs/INSTALL_EN.md
-- Known limitations: https://github.com/onmokoworks/OLM-for-mac/blob/v1.0.0/KNOWN_LIMITATIONS.en.md
-- How we verify: https://github.com/onmokoworks/OLM-for-mac/blob/v1.0.0/docs/BETA_SUPPORT.en.md
+- Installation guide: https://github.com/onmokoworks/OLM-for-mac/blob/v1.1.0/docs/INSTALL_EN.md
+- Known limitations: https://github.com/onmokoworks/OLM-for-mac/blob/v1.1.0/KNOWN_LIMITATIONS.en.md
+- How we verify: https://github.com/onmokoworks/OLM-for-mac/blob/v1.1.0/docs/BETA_SUPPORT.en.md
 - Bug reports: https://github.com/onmokoworks/OLM-for-mac/issues
 
 ## License
 
-This port inherits the license of the original OLM plugins (Apache License 2.0 by OLM Digital). The full text is in LICENSE in this folder. This is an unofficial port, not affiliated with OLM Digital, and has not been permitted or endorsed by them.
+This port inherits the license of the original OLM plugins (Apache License 2.0 by OLM Digital). The full text is in LICENSE in this folder. Licenses for other software included in OLM Anti Anti Alias and OLM UV Map are in THIRD_PARTY_NOTICES.txt and UCRTMATH-NOTICE. This is an unofficial port, not affiliated with OLM Digital, and has not been permitted or endorsed by them.

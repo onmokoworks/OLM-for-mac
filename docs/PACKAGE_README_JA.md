@@ -7,7 +7,7 @@ English: README.en.md
 ## インストール
 
 1. After Effectsを終了します。
-2. このフォルダーの中の10個の `.plugin` を、次のフォルダーにコピーします。
+2. このフォルダーの中の12個の `.plugin` を、次のフォルダーにコピーします。
 
    ```text
    ~/Library/Application Support/Adobe/Common/Plug-ins/7.0/MediaCore/
@@ -28,15 +28,16 @@ xattr -dr com.apple.quarantine ~/Library/Application\ Support/Adobe/Common/Plug-
 - macOS 11以降（Apple Silicon／Intel）
 - After Effects 2026（26.3）で確認しています
 - CPUレンダーのみ（GPUレンダーには非対応）
-- OLMSmootherは8／16 bpcのみ、ほかの9本は8／16／32 bpcに対応しています
+- OLMSmootherは8／16 bpcのみ、ほかの11本は8／16／32 bpcに対応しています
+- v1.1.0で追加したOLM Anti Anti AliasとOLM UV Mapは、Apple SiliconのMacで確認しています
 
 ## くわしい情報
 
-- インストールガイド：https://github.com/onmokoworks/OLM-for-mac/blob/v1.0.0/docs/INSTALL_JA.md
-- 既知の制限：https://github.com/onmokoworks/OLM-for-mac/blob/v1.0.0/KNOWN_LIMITATIONS.md
-- 検証の方法と結果：https://github.com/onmokoworks/OLM-for-mac/blob/v1.0.0/docs/BETA_SUPPORT.md
+- インストールガイド：https://github.com/onmokoworks/OLM-for-mac/blob/v1.1.0/docs/INSTALL_JA.md
+- 既知の制限：https://github.com/onmokoworks/OLM-for-mac/blob/v1.1.0/KNOWN_LIMITATIONS.md
+- 検証の方法と結果：https://github.com/onmokoworks/OLM-for-mac/blob/v1.1.0/docs/BETA_SUPPORT.md
 - 不具合の報告：https://github.com/onmokoworks/OLM-for-mac/issues
 
 ## ライセンス
 
-元のOLMプラグインのライセンス（OLM DigitalによるApache License 2.0）を継承しています。本文は同じフォルダーのLICENSEにあります。これは非公式の移植で、OLM Digitalとは関係なく、許可や承認は受けていません。
+元のOLMプラグインのライセンス（OLM DigitalによるApache License 2.0）を継承しています。本文は同じフォルダーのLICENSEにあります。OLM Anti Anti AliasとOLM UV Mapに含まれるほかのソフトウェアのライセンスは、THIRD_PARTY_NOTICES.txtとUCRTMATH-NOTICEにあります。これは非公式の移植で、OLM Digitalとは関係なく、許可や承認は受けていません。

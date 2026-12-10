@@ -41,6 +41,8 @@ With some settings, the Windows version itself fails, or reads memory outside it
 - OLMSmoother: no 32 bpc support (the same as the Windows version). In a 32 bpc comp, AE converts the bit depth for it.
 - OLMRadialBlur: rotation mode at high quality (for example Quality 50) can take over a minute per 1080p frame, because it does the same amount of work as the Windows version.
 - OLMDirectionalBlur: when 32 bpc footage has pixels with negative alpha and Back Alpha Fade is used, the result does not match the Windows version. In this case the Windows version reads memory whose contents are undefined. Ordinary footage never has negative alpha.
+- OLM Anti Anti Alias: the three palette buttons (Initalize colors, Add automatic colors, Clear colors list) have not yet been tested inside After Effects, nor has Undo/Redo after pressing them. The button names keep the original plugin's spelling.
+- OLM Anti Anti Alias and OLM UV Map (added in v1.1.0): tested only on Apple Silicon Macs. Intel Macs and Draft quality have not yet been checked inside After Effects.
 
 ## A render path AE does not normally use
 
