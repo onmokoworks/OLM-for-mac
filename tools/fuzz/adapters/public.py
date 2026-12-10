@@ -37,6 +37,20 @@ def messages(raw):
     return result
 
 
+
+def worker_timeout_environment(case_timeout):
+    """Align the AEX worker's per-call wall clock with the harness case timeout.
+
+    Workers before F55 stop every guest call after a fixed 20 s and report it as
+    "execution stopped before the guest returned", so a slow host (for example an
+    efficiency core) turned heavy cases into spurious oracle rejects. F55 reads
+    AEXCOMPAT_TIMEOUT_MICROSECONDS; older workers ignore it. An explicit value in
+    the caller's environment wins.
+    """
+    if os.environ.get('AEXCOMPAT_TIMEOUT_MICROSECONDS') or not case_timeout:
+        return {}
+    return {'AEXCOMPAT_TIMEOUT_MICROSECONDS': str(max(1, min(3_600_000_000, int(case_timeout * 1_000_000))))}
+
 class PublicAdapter:
     generator_version = 1
     routes = ('classic', 'smart')
@@ -65,6 +79,7 @@ class PublicAdapter:
         for key in list(self.env):
             if key.startswith(('OLM', 'DBLUR', 'COLORKEEP')):
                 del self.env[key]
+        self.env.update(worker_timeout_environment(self.timeout))
         self.binary = None
 
     def defaults(self, w, h):

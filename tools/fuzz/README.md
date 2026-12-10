@@ -7,9 +7,19 @@ python3 tools/fuzz/run.py --plugin radialblur --n 2000 --seed 1 --jobs 4 --budge
 Requires macOS arm64, Xcode command line tools, the existing AE SDK links
 (`Headers`, `Util`, `Resources`) in MAIN, the original AEX in MAIN, and a retained
 AEXCompat worker. Set `OLM_AEX_WORKER=/absolute/path/to/aex-guest-worker` or use
-`--worker` to select F30 or an older worker. Generation defaults to
-`~/.cache/olm-emu/worker-F32-deep/aex-guest-worker` (F30 UCRT/SSE NaN fixes plus
-legacy DEEP_PIXELS). Its SHA-256 is always recorded. Replay retains the saved
+`--worker` to select an older worker. Generation defaults to
+`~/.cache/olm-emu/worker-F55-timeout/aex-guest-worker` (F54c plus
+`AEXCOMPAT_TIMEOUT_MICROSECONDS`), falling back to `worker-F46-pow` when F55 is not
+built. Its SHA-256 is always recorded.
+
+Workers before F55 stop every guest call after a fixed 20 s wall clock and report
+it as "execution stopped before the guest returned". Heavy cases (for example
+RadialBlur Smart C46/C49, 9-17 s) then fail at random whenever macOS schedules the
+worker on an efficiency core. Adapters now pass `--case-timeout` to the worker as
+`AEXCOMPAT_TIMEOUT_MICROSECONDS`; F55 honours it and reports a wall-clock stop as a
+timeout (`budget`), older workers ignore it. To replay a saved corpus without the
+20 s limit, pass `--worker ~/.cache/olm-emu/worker-F55-timeout/aex-guest-worker`:
+on 2026-12-05 that replay matched all 2998 saved corpus cases. Replay retains the saved
 hash-bound worker unless `--worker` explicitly overrides it. `--main` overrides the automatically detected MAIN
 checkout. Assets are read in place. Production source comes from this worktree.
 
