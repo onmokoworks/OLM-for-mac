@@ -41,6 +41,8 @@ GPUレンダーには対応していません。
 - OLMSmoother：32 bpcには非対応です（Windows版も同じ）。32 bpcのコンポでは、AEが色深度を変換して渡します。
 - OLMRadialBlur：回転モードを高品質（Quality 50など）で使うと、1080pで1フレーム1分以上かかることがあります。Windows版と同じ量の計算をしているためです。
 - OLMDirectionalBlur：32 bpcの素材にアルファがマイナスの画素があり、Back Alpha Fadeを使っていると、結果がWindows版と一致しません。この条件では、Windows版が中身の決まっていないメモリを読んでいるためです。ふつうの素材で、アルファがマイナスになることはありません。
+- OLM Anti Anti Alias：ボタン名「Initalize colors」のつづりは、元のプラグインのままです。
+- OLM Anti Anti AliasとOLM UV Map（v1.1.0で追加）：確認したのはApple SiliconのMacだけです。IntelのMacとドラフト画質は、After Effects上ではまだ確かめていません。
 
 ## AEがふだん使わない描画方法
 

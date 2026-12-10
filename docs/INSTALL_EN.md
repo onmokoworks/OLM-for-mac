@@ -12,7 +12,7 @@
 
 1. Quit After Effects.
 2. Unzip the release ZIP.
-3. Copy the 10 `.plugin` files inside into:
+3. Copy the 12 `.plugin` files inside into:
 
    ```text
    ~/Library/Application Support/Adobe/Common/Plug-ins/7.0/MediaCore/
@@ -50,7 +50,7 @@ If you trust this project, you can unblock them:
 
 3. Start After Effects again.
 
-Only unblock these 10 plugins. If they still do not load, report the message you saw and your macOS version.
+Only unblock these 12 plugins. If they still do not load, report the message you saw and your macOS version.
 
 ## First checks
 
@@ -64,7 +64,7 @@ Only unblock these 10 plugins. If they still do not load, report the message you
 
 ## Uninstalling
 
-Quit After Effects and move the 10 OLM plugins out of `MediaCore`.
+Quit After Effects and move the 12 OLM plugins out of `MediaCore`.
 
 ## Reporting problems
 
