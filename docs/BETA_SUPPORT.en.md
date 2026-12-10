@@ -43,7 +43,8 @@ OLM Anti Anti Alias and OLM UV Map are compared with the original plugins as upd
 - Built for Windows and compared against the originals running in the emulator, 206 cases at each of 8, 16 and 32 bpc (including preview resolutions 1, 1/2 and 1/4) all matched.
 - The plugins built for Mac also match the originals on all 54 stored cases (18 per bit depth).
 - In After Effects 2026 on Mac (Apple Silicon), we exported the same 54 cases. AE converts alpha before and after an effect, so we compared against values that include that conversion; all matched. Reopening the saved projects kept every setting.
-- Not yet checked: the three palette buttons of Anti Anti Alias, Intel Macs, Draft quality, and exports from After Effects on Windows.
+- The three palette buttons of Anti Anti Alias were pressed in After Effects on Mac and wrote the colors as specified. Undo, Redo and the palette after saving and reopening were also checked.
+- Not yet checked: Intel Macs, Draft quality, and exports from After Effects on Windows.
 
 ## What we do not compare
 

@@ -21,7 +21,7 @@ Windows版After Effectsプラグイン「OLM Tools」をMacで利用できるよ
 | OLMSmoother | 8／16 bpc | 32 bpcには非対応です（Windows版も同様です）。32 bpcのコンポジションでは、After Effectsが色深度を変換して渡します |
 | OLMSmoother2 | 8／16／32 bpc | |
 | OLMToonDilate | 8／16／32 bpc | |
-| OLM Anti Anti Alias | 8／16／32 bpc | v1.1.0で追加しました。パレットを操作する3つのボタンは、After Effects上での動作をまだ確認していません |
+| OLM Anti Anti Alias | 8／16／32 bpc | v1.1.0で追加しました |
 | OLM UV Map | 8／16／32 bpc | v1.1.0で追加しました |
 
 ## Windows版との互換性

@@ -27,7 +27,8 @@ Output is compared bit-by-bit against the original Windows plugins. For details,
 
 - Against the originals running in an emulator, 206 cases at each of 8, 16 and 32 bpc all matched.
 - In After Effects 2026 on Mac (Apple Silicon), 54 exported cases all matched the originals' results. Reopening the saved projects kept every setting.
-- Not yet checked: the three palette buttons of Anti Anti Alias, Intel Macs, Draft quality, and comparison with After Effects on Windows.
+- The three palette buttons of Anti Anti Alias work as specified, and Undo and Redo work after pressing them.
+- Not yet checked: Intel Macs, Draft quality, and comparison with After Effects on Windows.
 
 ## Limitations and installation
 

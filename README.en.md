@@ -21,7 +21,7 @@ This is an unofficial port that allows the "OLM Tools" After Effects plugins, or
 | OLMSmoother | 8 / 16 bpc | No 32 bpc support (same as the Windows version). In a 32 bpc comp, AE converts the bit depth for it |
 | OLMSmoother2 | 8 / 16 / 32 bpc | |
 | OLMToonDilate | 8 / 16 / 32 bpc | |
-| OLM Anti Anti Alias | 8 / 16 / 32 bpc | New in v1.1.0. The three palette buttons have not yet been tested inside After Effects |
+| OLM Anti Anti Alias | 8 / 16 / 32 bpc | New in v1.1.0 |
 | OLM UV Map | 8 / 16 / 32 bpc | New in v1.1.0 |
 
 ## Compatibility with the Windows version
